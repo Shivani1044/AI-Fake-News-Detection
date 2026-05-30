@@ -1,0 +1,45 @@
+body{
+
+    background:#f4f4f4;
+    font-family:Arial;
+
+}
+
+.container{
+
+    width:70%;
+    margin:auto;
+    text-align:center;
+    margin-top:50px;
+
+}
+
+textarea{
+
+    width:80%;
+    height:250px;
+    padding:15px;
+    font-size:18px;
+
+}
+
+button{
+
+    padding:12px 30px;
+    font-size:18px;
+    margin-top:20px;
+    cursor:pointer;
+
+}
+
+h1{
+
+    color:#333;
+
+}
+
+h2{
+
+    color:red;
+
+}

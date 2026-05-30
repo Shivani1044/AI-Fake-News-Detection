@@ -1,0 +1,30 @@
+<html>
+<head>
+<title>Fake News Detection</title>
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class ="container">
+<h1>AI Fake News Detection System</h1>
+
+<form action="/predict" method="POST">
+
+<textarea
+name="news"
+placeholder="Paste news content here..."
+required>
+</textarea>
+
+<br>
+
+<button type="submit">
+Check News
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
